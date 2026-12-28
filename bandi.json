@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-28T18:11:00+01:00",
+  "bandi": [
+    {
+      "archiviato": false,
+      "contratto": "Tempo pieno e indeterminato (CCNL Sanità)",
+      "descrizione": "Profilo affine: monitoraggio e previsioni meteo-idro-climatiche con forte componente data science, analisi dati, machine learning, sviluppo Python e gestione database. Non è un profilo formalmente informatico.",
+      "ente": "ARPAE Emilia-Romagna",
+      "fonte": "inPA",
+      "posti": 2,
+      "requisiti": "Selezione per soli esami; domanda su inPA entro le 23:59 del 30/12/2026 (scadenza imminente). Riserva di 1 posto agli operatori volontari del Servizio Civile che hanno concluso senza demerito.",
+      "scadenza": "2026-12-30",
+      "sede": "Bologna",
+      "titolo": "n. 2 collaboratori tecnici professionali – Struttura Idro Meteo Clima (profilo affine data/ICT)",
+      "titoloRichiesto": "Laurea triennale in una delle classi L-6, L-7, L-8, L-9, L-28, L-30, L-31 Scienze e tecnologie informatiche, L-32, L-34, L-35, L-41 o equipollente",
+      "urlUfficiale": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3d2c498cd4be449b9055b238ad316cdc",
+      "zona": "emilia_romagna"
+    },
+    {
+      "archiviato": false,
+      "contratto": "Tempo determinato e pieno fino al 31/12/2027, eventualmente prorogabile",
+      "descrizione": "Supporto alla transizione digitale e al progetto smart city InSTARSmartCity (dati satellitari/terrestri, IoT e dati urbani) del Comune di Parma.",
+      "ente": "Comune di Parma",
+      "fonte": "inPA",
+      "posti": 1,
+      "requisiti": "Selezione per soli esami (prova orale, eventuale preselezione); domanda solo via inPA. ATTENZIONE: la scheda inPA indica chiusura 24/01/2027 ore 23:59 e stato aperto, mentre il bando originario riportava scadenza 25/12/2026: verificare sul sito del Comune prima di fare affidamento sulla proroga.",
+      "scadenza": "2027-01-24",
+      "sede": "Parma",
+      "titolo": "n. 1 posto di Funzionario specialista in transizione digitale (progetto InSTARSmartCity)",
+      "titoloRichiesto": "Laurea triennale, magistrale, specialistica o diploma del vecchio ordinamento in discipline informatiche, ingegneristiche o scientifiche (triennale in informatica ammessa)",
+      "urlUfficiale": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2fcab17b7b25409da249a8f3681601e0",
+      "zona": "emilia_romagna"
+    },
+    {
+      "archiviato": false,
+      "contratto": "Tempo pieno e indeterminato",
+      "descrizione": "Programmazione, coordinamento e gestione dei processi relativi ai sistemi ICT e alla sicurezza informatica del Comune di Rimini. È il bando più vicino a Ravenna tra quelli aperti verificati.",
+      "ente": "Comune di Rimini",
+      "fonte": "inPA",
+      "posti": 2,
+      "requisiti": "Concorso pubblico per esami; domanda su inPA entro le 12:00 del 25/01/2027. Inglese tecnico; sistemi operativi Linux o Windows Server, virtualizzazione VMware, reti/VLAN e sicurezza (firewall, antivirus). Tassa 10,00 €. Riserva prioritaria di 1 posto ai volontari delle Forze Armate, in subordine Servizio Civile.",
+      "scadenza": "2027-01-25",
+      "sede": "Rimini",
+      "titolo": "n. 2 posti di Funzionario Informatico – Area dei funzionari e delle elevate qualificazioni (codice 2026-114-4)",
+      "titoloRichiesto": "Diploma di laurea di durata triennale (L), oppure laurea specialistica/magistrale o diploma di laurea del vecchio ordinamento, senza limitazione a specifiche classi (la triennale in informatica L-31 è quindi ammessa)",
+      "urlUfficiale": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d93dfe8c27b9404eb1f20784e4a38b95",
+      "zona": "emilia_romagna"
+    },
+    {
+      "archiviato": false,
+      "contratto": "Contratto di formazione e lavoro a tempo pieno, 12 mesi",
+      "descrizione": "Ufficio Sistemi Informativi della Provincia di Parma: infrastrutture e servizi ICT, hardware/software/reti, applicativi gestionali, assistenza utenti, sicurezza dati, portale/intranet e transizione digitale.",
+      "ente": "Provincia di Parma",
+      "fonte": "inPA",
+      "posti": 1,
+      "requisiti": "Età da 18 anni a non più di 32 anni non compiuti alla scadenza (vincolo del contratto di formazione e lavoro). Selezione per esami, domanda su inPA. Riserva prioritaria volontari Forze Armate. Possibile trasformazione a tempo indeterminato previa valutazione positiva.",
+      "scadenza": "2027-01-29",
+      "sede": "Parma",
+      "titolo": "n. 1 posto di Istruttore di Sistemi Informatici (Area Istruttori) con contratto di formazione e lavoro",
+      "titoloRichiesto": "In alternativa al diploma a indirizzo informatico: laurea di primo livello DM 270/04 classe L-31 Scienze e tecnologie informatiche (o L-8, L-30, L-35; DM 509/99 classe 26 e affini) o lauree specialistiche/magistrali affini",
+      "urlUfficiale": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=31aadc346faa4a789fa9cefd4297db14",
+      "zona": "emilia_romagna"
+    }
+  ]
+}
