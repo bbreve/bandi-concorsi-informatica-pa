@@ -1,5 +1,4 @@
 {
-  "updatedAt": "2026-12-29T08:42:04+01:00",
   "bandi": [
     {
       "archiviato": false,
@@ -8,7 +7,7 @@
       "ente": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna (ARPAE)",
       "fonte": "inPA",
       "posti": 2,
-      "requisiti": "Requisiti generali PA (cittadinanza italiana/UE ex art. 38 D.Lgs. 165/2001, maggiore età, idoneità fisica, diritti civili e politici); riserva di 1 posto per operatori volontari del servizio civile; selezione per soli esami. Domanda su inPA entro le 23:59 del 30/12/2026.",
+      "requisiti": "Requisiti generali PA (cittadinanza italiana/UE ex art. 38 D.Lgs. 165/2001, maggiore età, idoneità fisica, diritti civili e politici); riserva di 1 posto per operatori volontari del servizio civile; selezione per soli esami. Domanda su inPA entro le 23:59 del 30/12/2026: scade oggi.",
       "scadenza": "2026-12-30",
       "sede": "Bologna (Struttura Idro Meteo Clima; graduatoria utilizzabile anche per altre sedi dell'Agenzia)",
       "titolo": "Selezione pubblica, per esami, per l'assunzione a tempo indeterminato di n. 2 collaboratori tecnici professionali, da assegnare alla Struttura Idro Meteo Clima, sede di Bologna",
@@ -18,12 +17,27 @@
     },
     {
       "archiviato": false,
+      "contratto": "Tempo indeterminato, full time lun-ven; Impiegato Direttivo (A160), CCNL dipendenti dei Consorzi di bonifica",
+      "descrizione": "Gestione e integrazione di sistemi informatici e software gestionali, infrastrutture hardware/rete/storage/datacenter, cybersecurity, progetti pilota software, soluzioni AI e telecontrollo SCADA/IoT.",
+      "ente": "Consorzio di Bonifica Pianura di Ferrara",
+      "fonte": "Università degli Studi di Ferrara (placement)",
+      "posti": 1,
+      "requisiti": "Inglese per documentazione hardware/software; patente B; idoneità fisica; cittadinanza italiana/UE; diritti civili e politici; assenza condanne ostative. Selezione per valutazione CV ed eventuale colloquio attitudinale (non concorso per esami). Candidatura con scheda di partecipazione, documento e CV via e-mail/PEC o consegna a mano entro il 31/12/2026. Nota: la homepage del Consorzio segnala un aggiornamento del 21/12/2026 su requisiti di nazionalità e scadenza: verificare sul sito dell'ente prima di candidarsi.",
+      "scadenza": "2026-12-31",
+      "sede": "Ferrara, uffici tecnici del Consorzio, via Mentana 7",
+      "titolo": "Avviso di selezione del personale per Impiegato Direttivo in ambito informatico",
+      "titoloRichiesto": "Laurea triennale o magistrale in L-8 Ingegneria dell'Informazione, L-31 Scienze e Tecnologie Informatiche, LM-32 Ingegneria Informatica, LM-18 Informatica, LM-25 Ingegneria dell'Automazione, o titoli equiparati/equipollenti",
+      "urlUfficiale": "https://www.unife.it/it/studiare/tirocini-placement/placement/opportunita-candidature/selezione-consorzio-bonifica-ferrara",
+      "zona": "emilia_romagna"
+    },
+    {
+      "archiviato": false,
       "contratto": "Tempo determinato e pieno, fino al 31/12/2027, eventualmente prorogabile",
       "descrizione": "Funzionario per la transizione digitale a supporto del progetto smart city InSTARSmartCity (dati satellitari e terrestri per la resilienza urbana); prova orale individuale, eventuale preselezione.",
       "ente": "Comune di Parma",
       "fonte": "inPA",
       "posti": 1,
-      "requisiti": "Domanda esclusivamente su inPA entro le 23:59 del 24/01/2027 secondo la scheda ufficiale inPA (stato Aperto). Attenzione: il testo del bando riportato da altre fonti indicava scadenza 25/12/2026 e prova orale 11/01/2027: riverificare la scadenza sul portale inPA prima di candidarsi.",
+      "requisiti": "Domanda esclusivamente su inPA entro le 23:59 del 24/01/2027 secondo la scheda ufficiale inPA (stato Aperto, riverificata il 30/12/2026). Attenzione: il testo originario del bando indicava scadenza 25/12/2026 e prova orale 11/01/2027 e non risulta una proroga ufficiale: la data inPA è incerta, presentare domanda senza aspettare gennaio finché inPA la accetta.",
       "scadenza": "2027-01-24",
       "sede": "Parma",
       "titolo": "Selezione pubblica per soli esami per la copertura di n. 1 posto di Funzionario specialista in transizione digitale (Area Funzionari ed Elevata Qualificazione), a tempo determinato e pieno, a supporto del progetto InSTARSmartCity",
@@ -61,5 +75,6 @@
       "urlUfficiale": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=31aadc346faa4a789fa9cefd4297db14",
       "zona": "emilia_romagna"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-30T08:42:24+01:00"
 }
