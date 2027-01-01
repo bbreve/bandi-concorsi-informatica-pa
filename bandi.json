@@ -16,7 +16,7 @@
       "zona": "emilia_romagna"
     },
     {
-      "archiviato": false,
+      "archiviato": true,
       "contratto": "Tempo indeterminato, full time lun-ven, Impiegato Direttivo A160 CCNL Consorzi di bonifica",
       "descrizione": "Gestione sistemi informatici, infrastrutture/reti/datacenter, cybersecurity, IA, telecontrollo SCADA/IoT; selezione per valutazione CV e colloquio.",
       "ente": "Consorzio di Bonifica Pianura di Ferrara",
@@ -91,5 +91,5 @@
       "zona": "emilia_romagna"
     }
   ],
-  "updatedAt": "2026-12-31T08:42:27+01:00"
+  "updatedAt": "2027-01-01T08:42:30+01:00"
 }
